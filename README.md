@@ -4,7 +4,7 @@ Hello! My name is Hanan Ahmed. I am a student at Minhaj University Lahore in the
 
 ## About My Course
 
-COMP113 - Application of ICT is a course. In this course, I am learning about Microsoft Word, Excel, PowerPoint, the internet, GitHub, and other computer applications.
+COMP113 - Application of ICT is a course. In this course, I am learning about Microsoft Word, Excel, PowerPoint, the internet , GitHub, and other computer applications.
 
 ## Purpose of This Repository
 
