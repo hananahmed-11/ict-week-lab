@@ -1,9 +1,6 @@
-# ict-week-lab
-My ICT practical lab work
-
 # About Me
 
-Hello! My name is Hanan Ahmed. I am a student at Minhaj University Lahore in the Department of Cyber Security. I am currently studying COMP113 - Application of ICT. I am interested in learning computer skills, programming, web development, and new technologies.
+Hello! My name is Hanan Ahmed. I am a student at Minhaj University Lahore in the Department of Cyber Security. I am currently studying COMP113 - Application of ICT.
 
 ## About My Course
 
